@@ -1,0 +1,116 @@
+# Project manifest for the Build Standard for LLMs v1.2.0.
+standard: "1.2.0"
+name: "grimoire-algorithms-of-the-arcane"
+description: "Static 1000-record algorithm atlas with deterministic visual/Web Audio synthesis and a 50-language implementation matrix scaffold."
+owner: "0thernes"
+year: "2026"
+project_type: web-app
+stack: [node]
+flags:
+  public: true
+  package: false
+  visual: true
+  ui: true
+  native: false
+  ai: false
+  personal_data: false
+  service: false
+  deployed: true
+  api: false
+  perf: false
+  concurrent: false
+  numeric: false
+  experimental: false
+  ml: false
+  formal: false
+items:
+  A01: {status: done, evidence: "README.md"}
+  A02: {status: todo}
+  A03: {status: partial, evidence: "README.md", note: "Run section covers local preview; add explicit Quickstart heading later"}
+  A04: {status: partial, evidence: "docs/BUILD_RUN_TEST.md"}
+  A05: {status: partial, evidence: "output/playwright/", note: "Screenshots exist in output/playwright/ but not embedded in README"}
+  A06: {status: done, evidence: "LICENSE.md", note: "Owner-only dilemma: copyright line references legacy LLC name"}
+  A07: {status: done, evidence: "CHANGELOG.md"}
+  A08: {status: done, evidence: "VERSION"}
+  A09: {status: done, evidence: "tools/audit-repo-hygiene.mjs"}
+  A10: {status: done, evidence: ".github/workflows/pages.yml"}
+  A11: {status: todo, note: "Local versioned candidate; no git tag release workflow yet"}
+  A12: {status: done, evidence: ".gitignore"}
+  A13: {status: partial, evidence: ".gitattributes", note: "Missing .editorconfig"}
+  A14: {status: done, evidence: "CONTRIBUTING.md"}
+  A15: {status: todo}
+  A16: {status: done, evidence: "SECURITY.md"}
+  A17: {status: todo}
+  A18: {status: todo}
+  A19: {status: done, note: "GitHub About description set"}
+  A20: {status: done, evidence: "ARCHITECTURE.md"}
+  A21: {status: todo}
+  A22: {status: done, evidence: "CITATION.cff"}
+  A23: {status: done}
+  A24: {status: done}
+  A25: {status: todo, note: "Pages workflow runs on ubuntu-latest only"}
+  A26: {status: todo}
+  A27: {status: done, evidence: ".github/workflows/pages.yml"}
+  A28: {status: n/a, note: "Zero-dependency static site without package manifest"}
+  A29: {status: partial, evidence: "KANBAN.md"}
+  A30: {status: todo}
+  A31: {status: todo, note: "Add justfile or Makefile wrapping tools/audit-*.mjs"}
+  A32: {status: done, evidence: "AGENTS.md"}
+  A33: {status: n/a, note: "Static site with no runtime env vars or config files"}
+  A34: {status: n/a, note: "Static browser site, not a backend service"}
+  A35: {status: todo}
+  A36: {status: partial, evidence: ".github/workflows/pages.yml"}
+  A37: {status: n/a, note: "No speed claims"}
+  A38: {status: partial, evidence: "output/playwright/accessibility-keyboard-audit-summary.json", note: "Keyboard accessibility audited; English-only UI"}
+  A39: {status: done, evidence: "NOTICE.md"}
+  A40: {status: n/a, note: "Does not call or ship an AI model"}
+  A41: {status: n/a, note: "Not an installable package"}
+  A42: {status: partial, evidence: "NOTICE.md"}
+  A43: {status: n/a, note: "Not a library package"}
+  A44: {status: partial, evidence: "docs/GLOSSARY.md", note: "Glossary exists; no standalone FAQ"}
+  A45: {status: n/a, note: "Static site with zero analytics or personal data collection"}
+  B01: {status: partial, evidence: "REPLICATION.md"}
+  B02: {status: n/a, note: "No package manifest"}
+  B03: {status: done, evidence: "docs/UNIQUENESS-AUDIT.md"}
+  B04: {status: done, evidence: "CLAIMS.md"}
+  B05: {status: done, evidence: "tools/audit-pages-artifact.mjs"}
+  B06: {status: done, evidence: "tools/audit-repo-hygiene.mjs"}
+  B07: {status: partial, evidence: "docs/AUDIT-LOG.md"}
+  B08: {status: partial, evidence: "output/playwright/polymath-1000-audit-summary.json"}
+  B09: {status: n/a, note: "No external API"}
+  B10: {status: todo}
+  B11: {status: todo}
+  B12: {status: todo}
+  B13: {status: todo}
+  B14: {status: todo}
+  B15: {status: n/a, note: "No native runtime code in web app"}
+  B16: {status: n/a, note: "No native runtime code in web app"}
+  B17: {status: todo}
+  B18: {status: todo}
+  B19: {status: n/a, note: "Single-threaded static browser app"}
+  B20: {status: n/a, note: "Not a numerical computation library"}
+  B21: {status: n/a, note: "Not a backend service"}
+  B22: {status: n/a, note: "Static educational atlas"}
+  B23: {status: n/a, note: "Static educational atlas"}
+  B24: {status: n/a, note: "Static educational atlas"}
+  B25: {status: n/a, note: "Static educational atlas"}
+  B26: {status: n/a, note: "No speed claims"}
+  B27: {status: n/a, note: "No speed claims"}
+  B28: {status: n/a, note: "No experimental or statistical claims"}
+  B29: {status: n/a, note: "No experimental claims"}
+  B30: {status: n/a, note: "No experimental claims"}
+  B31: {status: n/a, note: "No experimental claims"}
+  B32: {status: n/a, note: "No experimental claims"}
+  B33: {status: n/a, note: "No ML model"}
+  B34: {status: n/a, note: "No generative AI calls"}
+  B35: {status: todo}
+  B36: {status: done, evidence: "docs/SECURITY.md"}
+  B37: {status: todo}
+  B38: {status: todo}
+  B39: {status: n/a, note: "Not an experimental benchmark dataset"}
+  B40: {status: done, evidence: "docs/AUDIT-LOG.md"}
+  B41: {status: done, evidence: "LIMITATIONS.md"}
+  B42: {status: done, evidence: "CLAIMS.md"}
+  B43: {status: done, evidence: "REPLICATION.md"}
+  B44: {status: done, evidence: "REPLICATION.md"}
+  B45: {status: todo}

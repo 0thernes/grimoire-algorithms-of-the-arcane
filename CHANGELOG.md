@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-07-05
+## [0.9.13-local] - 2026-07-05
 
 - Bumped local patch version to `0.9.13-local` for the implementation matrix and publishing scaffold pass.
 - Added `implementations/` with 50 language/script target folders.

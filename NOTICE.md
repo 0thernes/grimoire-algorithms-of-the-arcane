@@ -2,7 +2,7 @@
 
 Project: GRIMOIRE - Algorithms of the Arcane
 
-Rights holder: 0thernes LLC and Alexander Donahue
+Rights holder: Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID 0009-0006-8168-9648; 0_0@0thernes.art)
 
 Current status: public-source, non-commercial, not-for-profit release candidate.
 

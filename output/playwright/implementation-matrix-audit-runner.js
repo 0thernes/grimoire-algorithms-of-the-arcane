@@ -128,7 +128,7 @@ async (page) => {
   if (!/Creative Commons Attribution-NonCommercial-ShareAlike 4\.0/i.test(text('LICENSE.md'))) {
     issues.push('LICENSE.md missing CC BY-NC-SA content intent');
   }
-  if (!/0thernes LLC/i.test(text('NOTICE.md')) || !/Alexander Donahue/i.test(text('NOTICE.md'))) {
+  if (!/Alexander (Stephen )?Donahue/i.test(text('NOTICE.md'))) {
     issues.push('NOTICE.md missing rights-holder attribution');
   }
 

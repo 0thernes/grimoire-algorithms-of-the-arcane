@@ -12,7 +12,7 @@ The root `catalog.json` is generated from the live browser runtime. It exports e
 
 The `implementations/` tree is a source-code expansion scaffold for 50 coder/developer language and scripting targets. It defines 50,000 planned native implementation cells and now generates a full 1000-record catalog adapter for every language target. The current verified native corpus has 103 runnable local-test cells across Boyer-Moore, Jump Consistency Hashing, Reservoir Sampling, Cycle Sort, Stooge Sort, Cocktail Shaker Sort, and Knuth-Morris-Pratt; remaining native cells stay planned until real language-specific code, tests, complexity notes, and source/provenance notes are added. `docs/IMPLEMENTATION-ACCELERATION.md` records the current plan for turning the remaining matrix into reusable contracts and emitters instead of one-off hand ports.
 
-The non-commercial publication files are project notices, not legal advice. `LICENSE.md`, `NOTICE.md`, `CONTRIBUTING.md`, `SECURITY.md`, and `CITATION.cff` preserve the intended attribution and non-commercial posture for 0thernes LLC, Alexander Donahue, and GRIMOIRE.
+The non-commercial publication files are project notices, not legal advice. `LICENSE.md`, `NOTICE.md`, `CONTRIBUTING.md`, `SECURITY.md`, and `CITATION.cff` preserve the intended attribution and non-commercial posture for Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID 0009-0006-8168-9648) and GRIMOIRE.
 
 The navigation rail includes search and filters for active volume, tag, engine, source status, sonic family, and visual family. Each card exposes a visible source-status badge so records needing future record-specific citation work are obvious in the UI.
 

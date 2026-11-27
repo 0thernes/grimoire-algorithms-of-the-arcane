@@ -547,7 +547,7 @@ Important distinction: a license that forbids commercial use is generally source
 
 - Code and site source: PolyForm Noncommercial 1.0.0 style terms.
 - Docs, images, visual explanations, and catalog text: CC BY-NC-SA 4.0 style terms.
-- Attribution: 0thernes LLC and Alexander Donahue.
+- Attribution: Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID 0009-0006-8168-9648; 0_0@0thernes.art).
 - Commercial licensing: contact the rights holder.
 
 ## Before Public Launch
@@ -600,7 +600,7 @@ function makeNoticeFile() {
 
 Project: GRIMOIRE - Algorithms of the Arcane
 
-Rights holder: 0thernes LLC and Alexander Donahue
+Rights holder: Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID 0009-0006-8168-9648; 0_0@0thernes.art)
 
 Current status: public-source, non-commercial, not-for-profit release candidate.
 

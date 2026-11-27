@@ -1,0 +1,20 @@
+# GRIMOIRE - Algorithms of the Arcane
+
+> Static interactive 1000-record algorithm atlas with deterministic visual/Web Audio synthesis and a 50-language implementation matrix scaffold. Built and verified to the Build Standard for LLMs v1.2.0.
+
+Start with AGENTS.md for commands and hard rules.
+
+## Agent instructions
+
+- [AGENTS.md](AGENTS.md): canonical agent instructions, hard rules, layout, and known traps
+- [repo.yaml](repo.yaml): Build Standard v1.2.0 manifest and item statuses
+
+## Project docs
+
+- [README.md](README.md): scope, local run, Pages workflow, verification contract
+- [ABOUT.md](ABOUT.md): project purpose and honesty line
+- [CLAIMS.md](CLAIMS.md): every claim mapped to its command, audit check, and falsification criterion
+- [LIMITATIONS.md](LIMITATIONS.md): planned-vs-verified boundaries and literal-versus-metaphor table
+- [REPLICATION.md](REPLICATION.md): step-by-step clean-clone verification commands
+- [SECURITY.md](SECURITY.md): static-site threat model and non-claims
+- [docs/FILE_MAP.md](docs/FILE_MAP.md): complete file inventory

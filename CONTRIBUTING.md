@@ -4,7 +4,7 @@ GRIMOIRE accepts future contributions only when they improve factual accuracy, v
 
 ## Rules
 
-- Preserve attribution to 0thernes LLC, Alexander Donahue, and GRIMOIRE - Algorithms of the Arcane.
+- Preserve attribution to Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID 0009-0006-8168-9648) and GRIMOIRE - Algorithms of the Arcane.
 - Do not add placeholder code that pretends to implement an algorithm.
 - Do not mark a language implementation as verified until runnable code, tests, complexity notes, and source/provenance notes exist.
 - Do not add inventor, first-publication, primary-user, or deployment claims without record-specific citations.
