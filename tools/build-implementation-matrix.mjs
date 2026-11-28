@@ -559,7 +559,7 @@ Have counsel or the rights holder review \`LICENSE.md\`, \`NOTICE.md\`, and repo
 function makeLicenseFile() {
   return `# GRIMOIRE Non-Commercial Source License Notice
 
-Copyright (c) 2026 0thernes LLC and Alexander Donahue.
+Copyright (c) 2026 Alexander Stephen Donahue (0thernes, ORCID 0009-0006-8168-9648).
 
 This repository is made publicly readable for learning, research, study, review, experimentation, and non-commercial creative/technical use.
 
@@ -579,7 +579,7 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 Public forks, remixes, educational uses, and derivative works must preserve attribution to:
 
-- 0thernes LLC
+- Alexander Stephen Donahue (0thernes)
 - Alexander Donahue
 - GRIMOIRE - Algorithms of the Arcane
 
